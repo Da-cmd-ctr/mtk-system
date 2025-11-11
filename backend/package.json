@@ -1,0 +1,26 @@
+{
+  "name": "sistema-mtk-backend",
+  "version": "1.0.0",
+  "description": "API MTK (Node + Express + MariaDB)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cloudinary": "^2.7.0",
+    "cors": "^2.8.5",
+    "dayjs": "^1.11.18",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "jspdf": "^3.0.3",
+    "jspdf-autotable": "^5.0.2",
+    "multer": "^2.0.2",
+    "multer-storage-cloudinary": "^4.0.0",
+    "mysql2": "^3.9.7",
+    "pdfkit": "^0.17.2",
+    "streamifier": "^0.1.1"
+  }
+}
